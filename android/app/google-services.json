@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "483267119056",
+    "firebase_url": "https://attendentapp-777fa-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "attendentapp-777fa",
+    "storage_bucket": "attendentapp-777fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483267119056:android:d8139bbe377b97e109dbd5",
+        "android_client_info": {
+          "package_name": "com.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSsbvHbsgfAItjj4cN-SHxmtS3ZIiaaIo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483267119056:android:ecfcf533be962a2e09dbd5",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSsbvHbsgfAItjj4cN-SHxmtS3ZIiaaIo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
